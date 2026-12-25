@@ -12,7 +12,7 @@ a cool little ornament that you can hang on your christmas tree, with a 555 LED 
 1 555 Timer <br>
 1 4017 IO Expander <br>
 1 50k Ohm Potentiometer <br>
-PCB: $4.00 <br>
+PCB: $13.30 <br>
 Shipping: $3.30 <br>
 
 ## Other images
