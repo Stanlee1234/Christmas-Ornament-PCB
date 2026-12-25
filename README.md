@@ -7,13 +7,13 @@ a cool little ornament that you can hang on your christmas tree, with a 555 LED 
 
 ## BOM
 
-10 LEDs
-1 470 Ohm Resistor
-1 555 Timer
-1 4017 IO Expander
-1 50k Ohm Potentiometer
-PCB: $4.00
-Shipping: $3.30
+10 LEDs <br>
+1 470 Ohm Resistor <br>
+1 555 Timer <br>
+1 4017 IO Expander <br>
+1 50k Ohm Potentiometer <br>
+PCB: $4.00 <br>
+Shipping: $3.30 <br>
 
 ## Other images
 <img width="661" height="512" alt="Screenshot 2026-12-24 at 16 36 11" src="https://github.com/user-attachments/assets/29153c5c-6d1b-4cee-9786-84300e90453b" />
